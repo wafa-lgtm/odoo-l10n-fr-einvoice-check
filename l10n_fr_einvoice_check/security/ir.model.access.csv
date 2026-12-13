@@ -1,0 +1,2 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_l10n_fr_einvoice_check,l10n_fr.einvoice.check,model_l10n_fr_einvoice_check,account.group_account_manager,1,1,1,1
