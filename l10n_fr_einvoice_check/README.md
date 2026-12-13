@@ -1,6 +1,6 @@
 # Diagnostic facturation électronique France
 
-Module Odoo gratuit (LGPL-3) pour Odoo 18 et 19. Il parcourt votre base et liste ce qui bloquera vos factures électroniques. **Lecture seule** : il ne modifie aucune de vos données.
+Module Odoo gratuit (LGPL-3) pour Odoo 17. Il parcourt votre base et liste ce qui bloquera vos factures électroniques. **Lecture seule** : il ne modifie aucune de vos données.
 
 *English version below.*
 
@@ -34,7 +34,7 @@ Règles officielles : [impots.gouv.fr](https://www.impots.gouv.fr/professionnel/
 
 ## English
 
-Free Odoo module (LGPL-3) for Odoo 18 and 19. It scans your database and lists what will block French e-invoicing. **Read-only**: it never changes your data. The interface is in French.
+Free Odoo module (LGPL-3) for Odoo 17. It scans your database and lists what will block French e-invoicing. **Read-only**: it never changes your data. The interface is in French.
 
 1. Install the module.
 2. As an Invoicing administrator, open **Invoicing (or Accounting) > Reporting > Diagnostic facturation électronique**.

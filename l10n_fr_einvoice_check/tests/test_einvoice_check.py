@@ -17,9 +17,8 @@ VALID_VAT = 'FR44732829320'
 class TestEinvoiceCheck(AccountTestInvoicingCommon):
 
     @classmethod
-    @AccountTestInvoicingCommon.setup_country('fr')
     def setUpClass(cls):
-        super().setUpClass()
+        super().setUpClass(chart_template_ref='fr')
         cls.company = cls.company_data['company']
         cls.Check = cls.env['l10n_fr.einvoice.check']
         cls.tax = cls.company_data['default_tax_sale']
